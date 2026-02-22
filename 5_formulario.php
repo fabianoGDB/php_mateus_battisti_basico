@@ -9,7 +9,6 @@ if (isset($_GET['nome']) && isset($_GET['idade'])) {
 
 ?>
 
-
 <!DOCTYPE html>
 <html lang="en">
 
